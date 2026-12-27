@@ -1,47 +1,29 @@
-# 👋 Hi, I'm Humbe Jeffrey
+# Humbe Jeffrey
 
-**Senior Full-Stack & Fintech Systems Engineer | Founder at [KoboSync](https://kobosync.com)**
+**Senior Backend Engineer | Founder, [KoboSync](https://kobosync.com)**
 
-I am a product-focused software engineer with 6+ years of experience building resilient, zero-to-one financial infrastructure, distributed backends, and AI-powered applications. I specialize in **TypeScript, Go, Next.js, and Node.js**, turning complex operational workflows into fast, reliable software.
+I build financial backends that stay correct when things fail: webhooks arrive twice, workers crash mid-job and replicas fall behind. 7+ years of software engineering, mainly in TypeScript and Node.js.
 
----
+## What I'm building
 
-### 🚀 What I'm Building
+- **[KoboSync](https://kobosync.com):** Reconciles Paystack, Flutterwave and Monnify payments into Google Sheets, Xero and QuickBooks, with VAT tracking and PDF receipts.
+- **ClauseGuard:** Contract review using semantic diffing and LLMs.
+- **LiveTutor:** AI math tutor that keeps speech in sync with rendered notation.
 
-- 💳 **Founder & Lead Engineer at [KoboSync](https://kobosync.com):** Building an automated financial backend for Nigerian merchants and finance teams. KoboSync ingests payment webhooks from **Paystack, Flutterwave, and Monnify**, reconciles transactions into **Google Sheets, Xero, and QuickBooks** in under 3 seconds, isolates **7.5% VAT** for NRS compliance, and dispatches instant **WhatsApp PDF receipts**.
-- ⚖️ **AI Contract Review SaaS (ClauseGuard):** Architected semantic diff engines and LLM-driven review pipelines that reduce contract comparison time by 70%.
-- 🎓 **[LiveTutor](https://vercel.app):** Built an AI math tutor featuring synchronized audio-visual engines for sub-second alignment between AI speech and mathematical notations.
+## Selected code
 
----
+**[ledger-flow](https://github.com/humbejeff2116/ledger-flow):** Order, payment and settlement pipeline on PostgreSQL and BullMQ.
+- No dual writes: state changes and events commit in one transaction (outbox).
+- Crash recovery: `SKIP LOCKED` claims with leases and fencing tokens.
+- Failure handling: jittered backoff, dead-letter replay, circuit breaker.
+- Correctness: double-entry ledger with invariant checks, lag-aware replica reads.
 
-### 🛠 Technical Stack
+**[job-orchestrator](https://github.com/humbejeff2116/job-orchestrator):** Job runner built only on Node.js core modules: worker-thread pool, crashed-worker replacement, append-only state log.
 
-- **Languages:** TypeScript, Go (Golang), JavaScript (ES6+), SQL (PostgreSQL)
-- **Frontend:** Next.js (App Router), React, Tailwind CSS, TanStack Query
-- **Backend & Distributed Systems:** Node.js, Express, Go (Gin), Drizzle ORM, PostgreSQL, Redis, BullMQ, Webhooks & Idempotent Event Pipelines
-- **AI & Real-Time:** LLM Integration, WebSockets (Socket.io), Stream Processing
+## Stack
 
----
+TypeScript · Go · Node.js · Next.js · PostgreSQL · Redis · Docker
 
-### 📌 Highlighted Open-Source & Architecture Work
+## Contact
 
-- **[ledger-flow](https://github.com):** High-resiliency order, payment, and double-entry settlement pipeline built with TypeScript, PostgreSQL (primary-replica + PgBouncer), Opossum circuit breakers, and BullMQ.
-- **[job-orchestrator](https://github.com):** Distributed background job processing and task orchestration engine in TypeScript.
-- **[go-gin-mongo-api](https://github.com):** High-throughput RESTful API architecture built with Go, Gin, and MongoDB.
-
----
-
-### ✍ Writing & Thoughts
-
-I write about scalable system architecture, payment engineering, and building software at **High Level Codes**.
-
----
-
-### 📫 Let's Connect
-
-- **Product:** [kobosync.com](https://kobosync.com)
-- **LinkedIn:** [humbe-jeffrey](https://linkedin.com/in/humbe-jeffrey)
-- **X (Twitter):** [@jeff__codes](https://x.com/jeff__codes)
-- **Email:** humbejeff2116@gmail.com
-
-> *"I don't just write code; I build resilient systems that drive real business value."*
+[LinkedIn](https://linkedin.com/in/humbe-jeffrey) · [X](https://x.com/jeff__codes) · [Email](mailto:humbejeff2116@gmail.com)
